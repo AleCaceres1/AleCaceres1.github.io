@@ -8,7 +8,9 @@ header{position:sticky;top:0;z-index:3;background:#09091af7;border-bottom:1px so
 svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
 a{color:inherit;text-decoration:none;transition:.18s}
 .brand{font-weight:700;font-size:1.3rem;letter-spacing:-.045em}
-.brand svg{margin-right:11px}
+.icon-definitions{display:none}
+.github-icon{fill:currentColor;stroke:none}
+.brand svg{width:35px;height:30px;fill:var(--purple);stroke:none;margin-right:11px}
 span,a:hover,.active,.role,.hello b,strong,summary,.label,.videos a:before{color:var(--purple)}
 nav{gap:clamp(22px,3vw,50px);font-size:.96rem;color:#cac9da}
 nav a{position:relative}
